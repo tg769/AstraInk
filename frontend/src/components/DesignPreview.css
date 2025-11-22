@@ -1,0 +1,22 @@
+.design-preview {
+  padding: 16px 24px;
+  text-align: center;
+  border-top: 1px solid #e5e5e7;
+}
+
+.download-button {
+  background: #34c759;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.download-button:hover {
+  background: #2fb34a;
+  transform: translateY(-1px);
+}

@@ -1,0 +1,64 @@
+.reference-upload {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.reference-upload h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 8px;
+}
+
+.upload-hint {
+  font-size: 13px;
+  color: #6e6e73;
+  margin-bottom: 16px;
+}
+
+.upload-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload-button:hover {
+  background: #5568d3;
+}
+
+.upload-error {
+  margin-top: 12px;
+  padding: 10px;
+  background: #ffe5e5;
+  border: 1px solid #ffcccc;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #d32f2f;
+}
+
+.uploaded-preview {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.uploaded-preview img {
+  max-width: 100%;
+  height: auto;
+  max-height: 200px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.uploaded-preview p {
+  font-size: 13px;
+  color: #34c759;
+  font-weight: 500;
+}
