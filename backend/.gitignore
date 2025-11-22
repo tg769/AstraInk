@@ -13,3 +13,4 @@ build/
 .env
 uploads/*
 !uploads/.gitkeep
+config.py 
